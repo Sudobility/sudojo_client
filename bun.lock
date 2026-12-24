@@ -6,7 +6,7 @@
       "name": "@sudobility/sudojo_client",
       "devDependencies": {
         "@eslint/js": "~10.0.1",
-        "@sudobility/di": "^1.5.91",
+        "@sudobility/di": "^1.5.92",
         "@sudobility/sudojo_types": "^1.2.87",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": "~5.104.5",
@@ -25,7 +25,7 @@
         "vitest": "~4.1.12",
       },
       "peerDependencies": {
-        "@sudobility/di": "^1.5.91",
+        "@sudobility/di": "^1.5.92",
         "@sudobility/sudojo_types": "^1.2.87",
         "@sudobility/types": "^1.11.3",
         "@tanstack/react-query": ">=5.0.0",
@@ -374,7 +374,7 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/di": ["@sudobility/di@1.5.91", "https://npm.pkg.github.com/download/@sudobility/di/1.5.91/5bdccb64b98d44119f84f0148e2a8c36a0d2e03a", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.2", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-9iC5Ug9SiO4bm+RvuvhHRu1WaxWb1XMkM0atsSdshTD3lh4DHZqWuTa7khScWwljaiuV7E/8YRVnxIkHoz2+aQ=="],
+    "@sudobility/di": ["@sudobility/di@1.5.92", "https://npm.pkg.github.com/download/@sudobility/di/1.5.92/1823a97dff47af21df45b7d1a89c22894605ba49", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.3", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-k/vW6Ih1ZXfy7hTk2o1SDl7B5uM/AK9ITrDwpazc9ioV5VK62zfUwXUCSUuYnSUTHUlv73lcrBzEe2vn5KIwSw=="],
 
     "@sudobility/sudojo_types": ["@sudobility/sudojo_types@1.2.87", "https://npm.pkg.github.com/download/@sudobility/sudojo_types/1.2.87/0f234c758ee84f9290a723a29fdd4f9d47fc5fac", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-5j/3qZpPA6V3cjIZt1+lcFU0JYvvjhpu8LrMT110568VBqzwQZ0qVLJa3P6AVnrgozLi7xmXRY2oZGYNfskL0w=="],
 
